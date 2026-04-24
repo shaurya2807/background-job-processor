@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)",
+      "Bash(dotnet add *)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet run *)",
+      "Bash(echo \"PID=$!\")",
+      "Bash(curl -s http://localhost:5000/health)",
+      "Bash(kill 48)",
+      "Bash(curl -s http://localhost:5000/api/jobs/__TRACKED_VAR__)",
+      "Bash(kill 310)"
+    ]
+  }
+}

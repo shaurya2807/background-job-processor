@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{9416F531-0390-4A03-9B5B-16DBC7F6E9D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BackgroundJobProcessor.Api", "src\BackgroundJobProcessor.Api\BackgroundJobProcessor.Api.csproj", "{AA1D49DF-0CA8-4471-AD32-C53A11AE9E56}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AA1D49DF-0CA8-4471-AD32-C53A11AE9E56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA1D49DF-0CA8-4471-AD32-C53A11AE9E56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA1D49DF-0CA8-4471-AD32-C53A11AE9E56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA1D49DF-0CA8-4471-AD32-C53A11AE9E56}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AA1D49DF-0CA8-4471-AD32-C53A11AE9E56} = {9416F531-0390-4A03-9B5B-16DBC7F6E9D1}
+	EndGlobalSection
+EndGlobal

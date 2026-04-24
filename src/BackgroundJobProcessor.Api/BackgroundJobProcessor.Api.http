@@ -1,0 +1,6 @@
+@BackgroundJobProcessor.Api_HostAddress = http://localhost:5032
+
+GET {{BackgroundJobProcessor.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

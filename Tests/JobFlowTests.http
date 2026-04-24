@@ -1,0 +1,54 @@
+### Create email job
+POST http://localhost:5000/api/jobs
+Content-Type: application/json
+
+{
+  "jobType": "email",
+  "payload": { "to": "test@grab.com", "subject": "Hello Grab", "body": "Test" },
+  "priority": 1,
+  "maxAttempts": 3
+}
+
+###
+
+### Create report job
+POST http://localhost:5000/api/jobs
+Content-Type: application/json
+
+{
+  "jobType": "report",
+  "payload": { "reportType": "sales", "fromDate": "2024-01-01", "toDate": "2024-01-31" },
+  "priority": 2
+}
+
+###
+
+### Create data sync job
+POST http://localhost:5000/api/jobs
+Content-Type: application/json
+
+{
+  "jobType": "data_sync",
+  "payload": { "sourceSystem": "CRM", "targetSystem": "DataWarehouse", "recordCount": "5000" },
+  "priority": 0
+}
+
+###
+
+### Get job by ID (replace with real ID from POST response)
+GET http://localhost:5000/api/jobs/REPLACE_WITH_ID
+
+###
+
+### Get pending jobs
+GET http://localhost:5000/api/jobs?status=Pending
+
+###
+
+### Get completed jobs
+GET http://localhost:5000/api/jobs?status=Completed
+
+###
+
+### Health check
+GET http://localhost:5000/health

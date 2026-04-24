@@ -1,0 +1,32 @@
+## Build output
+bin/
+obj/
+
+## Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+*.nupkg
+*.nuspec
+project.lock.json
+packages/
+.nuget/
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Secrets / local overrides
+appsettings.Development.json
+appsettings.Local.json
+*.pfx
+*.p12
+
+## Logs
+*.log
+logs/
